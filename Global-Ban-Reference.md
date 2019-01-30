@@ -19,9 +19,10 @@ In order to obtain a token, please join our [official server](https://discord.gg
 
 Base URL: `https://beta.renegadebot.tk/api`
 
-## Check if a user is globally banned ##
 ### Method: `GET`
 ### URL: `/globalbans/{user.id}`
+Checks if the user is on the ban list.
+
 
 | Name | Type | Description |
 |------|------|-------------|
