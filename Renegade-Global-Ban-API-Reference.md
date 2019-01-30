@@ -58,3 +58,8 @@ Data:
 | reason | string | The reason the user is being globally banned |
 | proof | string | A link to proof |
 
+Returns: `success` or `error`
+Example response:
+```js
+{ done: true }
+```
