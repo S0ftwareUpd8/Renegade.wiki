@@ -18,10 +18,12 @@ In order to obtain a token, please join our [official server](https://discord.gg
 # Reference #
 
 Base URL: `https://beta.renegadebot.tk/api`
+---------------------------------------
 
 ### Method: `GET`
 ### URL: `/globalbans/{user.id}`
-Checks if the user is on the ban list.
+#### Checks if the user is on the ban list.
+
 
 
 | Name | Type | Description |
