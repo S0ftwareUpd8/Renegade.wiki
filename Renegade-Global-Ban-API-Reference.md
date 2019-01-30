@@ -50,6 +50,7 @@ In order to obtain a token, please join our [official server](https://discord.gg
 If you do not have an Administrative token, this will return 401
 
 Data:
+
 | Name | Type | Description |
 |------|------|-------------|
 | username | string | The username and tag of the user |
