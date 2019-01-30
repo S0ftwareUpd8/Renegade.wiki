@@ -17,7 +17,7 @@ In order to obtain a token, please join our [official server](https://discord.gg
 
 # Reference #
 
-Base URL: `https://beta.renegadebot.tk/api`
+## Base URL: `https://beta.renegadebot.tk/api`
 ---------------------------------------
 
 ### Method: `GET`
