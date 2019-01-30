@@ -59,6 +59,7 @@ Data:
 | proof | string | A link to proof |
 
 Returns: `success` or `error`
+
 Example response:
 ```js
 { done: true }
