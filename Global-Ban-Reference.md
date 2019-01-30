@@ -19,9 +19,20 @@ In order to obtain a token, please join our [official server](https://discord.gg
 
 Base URL: `https://beta.renegadebot.tk/api`
 
+## Method: `GET`
+## URL: `/globalbans/{user.id}`
+
 | Name | Type | Description |
 |------|------|-------------|
 | username | string | The username and tag of the user |
 | id | int | The snowflake of the user | 
 | reason | string | The reason for the global ban |
 | appealable | bool | Whether the ban can be appealed |
+
+#### Example
+```js
+{ username: 'S0ftwareUpd8#9999',
+  id: 425023068004548618,
+  reason: 'Spam',
+  appealable: true }
+```
