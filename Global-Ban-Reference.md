@@ -11,7 +11,7 @@ You can include this by doing
 });
 ```
 
-# Obtaining a token #
+## Obtaining a token 
 In order to obtain a token, please join our [official server](https://discord.gg/ZHwZhDE) and send a message in the #support channel.
 
 
