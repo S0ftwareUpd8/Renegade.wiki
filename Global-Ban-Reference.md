@@ -19,8 +19,8 @@ In order to obtain a token, please join our [official server](https://discord.gg
 
 Base URL: `https://beta.renegadebot.tk/api`
 
-## Method: `GET`
-## URL: `/globalbans/{user.id}`
+### Method: `GET`
+### URL: `/globalbans/{user.id}`
 
 | Name | Type | Description |
 |------|------|-------------|
