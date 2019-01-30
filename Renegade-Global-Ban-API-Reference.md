@@ -47,6 +47,7 @@ In order to obtain a token, please join our [official server](https://discord.gg
 ### URL: `/globalbans/add/{user.id}`
 #### Adds a user to the ban list.
 
+If you do not have an Administrative token, this will return 401
 
 Data:
 | Name | Type | Description |
@@ -54,20 +55,5 @@ Data:
 | username | string | The username and tag of the user |
 | id | int | The snowflake of the user | 
 | reason | string | The reason the user is being globally banned |
-| proof | string | A link to proof
-
----------------------------------------
-
-### Method: `DELETE`
-### URL: `/globalbans/remove/{user.id}`
-#### Removes a user from the ban list.
-
-
-Data:
-| Name | Type | Description |
-|------|------|-------------|
-| username | string | The username and tag of the user |
-| id | int | The snowflake of the user | 
-| reason | string | The reason the user is being unbanned |
-
+| proof | string | A link to proof |
 
